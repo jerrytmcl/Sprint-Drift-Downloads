@@ -11,8 +11,10 @@ from memory.
 
 [Download the latest signed and notarized release](https://github.com/jerrytmcl/Sprint-Drift-Downloads/releases/latest).
 
-The current release is **Sprint Drift 0.1.3**. It requires macOS 15 or later
-on Apple silicon.
+The current release is [Sprint Drift 0.1.4](https://github.com/jerrytmcl/Sprint-Drift-Downloads/releases/tag/v0.1.4).
+It requires macOS 15 or later on Apple silicon.
+
+Already installed? Choose **Sprint Drift → Check for Updates…**.
 
 ## Why use it?
 

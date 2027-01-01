@@ -6,6 +6,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>SprintDrift</title>
         <item>
+            <title>0.1.4</title>
+            <pubDate>Fri, 01 Jan 2027 14:53:23 -0500</pubDate>
+            <link>https://github.com/jerrytmcl/Sprint-Drift-Downloads/releases/tag/v0.1.4</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink sparkle:edSignature="GamJGjQK4z5xKcSa+ylXv/vCV6TMEmrfqzfYj35fbiSJrmS0MLn9XTVw5tmENgVKTapccN8+cIfyyAwz0dXTBw==" sparkle:length="1159">https://jerrytmcl.github.io/Sprint-Drift-Downloads/SprintDrift-0.1.4.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/jerrytmcl/Sprint-Drift-Downloads/releases/download/v0.1.4/SprintDrift-0.1.4.dmg" length="6392491" type="application/octet-stream" sparkle:edSignature="bJ6CykDDKDhH4xJxFTTmSR4SLZPiv7rCGQ1zRP8UGhQjNwlNCb821Y99+0S2ivUbb1fLjsvoUuMsG9QvdQF7Dw=="/>
+        </item>
+        <item>
             <title>0.1.3</title>
             <pubDate>Mon, 28 Sep 2026 17:53:12 -0700</pubDate>
             <link>https://github.com/jerrytmcl/Sprint-Drift-Downloads/releases/tag/v0.1.3</link>
@@ -27,20 +38,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:releaseNotesLink sparkle:edSignature="mhPmXff/Wil/TRTMXsFN3Q+CHpdOXVJbNzWcp1ql3FjEo/geMOAbhSDLMv3gHZHcbFGvpZ1zK8LAoVez6cqzDQ==" sparkle:length="1783">https://jerrytmcl.github.io/Sprint-Drift-Downloads/SprintDrift-0.1.2.md</sparkle:releaseNotesLink>
             <enclosure url="https://github.com/jerrytmcl/Sprint-Drift-Downloads/releases/download/v0.1.2/SprintDrift-0.1.2.dmg" length="6325620" type="application/octet-stream" sparkle:edSignature="+Wc++Vm/lSexuo2vClJWd4oi9Xw6CllBoLX8lFjp7K3VS/Pwe8nO/uELqdNOvy2n6Jh4Px3XzN8zM6+Q+CprCw=="/>
         </item>
-        <item>
-            <title>0.1.1</title>
-            <pubDate>Thu, 24 Sep 2026 14:19:02 -0700</pubDate>
-            <link>https://github.com/jerrytmcl/Sprint-Drift-Downloads/releases/tag/v0.1.1</link>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink sparkle:edSignature="75hHXqfqvZS4Y4g7KfrrtzcqkgzeOOmozwHsskE6WQLFdn1/blvYdK/1tExIYlxZRGUy3scdzDmvY35dAiacCA==" sparkle:length="1375">https://jerrytmcl.github.io/Sprint-Drift-Downloads/SprintDrift-0.1.1.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/jerrytmcl/Sprint-Drift-Downloads/releases/download/v0.1.1/SprintDrift-0.1.1.dmg" length="6290441" type="application/octet-stream" sparkle:edSignature="jaHlgnGAFCGVi7t3XnfJ5tJGms6rmkU08LQG9zpmRTqDgGo6suP5OqHJD3QXrwICAikyL8kMcoi4bfdLPEsiCg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: JBVJYK5H+JFAUHM7BCbw26UYkhj91tXsNXY8CPg47bNmxMC95hvh0CwFlXPGymrWjxzcH6JtynsypjXnUQkZCw==
+edSignature: 9+utV7Z68krFmntqwPi82t6OmPnmrQebVjUOom1U0zvvt5RgidfqUIHbCd7sGDCmDIxSzv23r0ka91TpZovKAg==
 length: 3630
 -->
